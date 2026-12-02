@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "key": "chuangxiang",
+      "name": "创享影视",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jinying",
+      "name": "金鹰",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod?source=2680151544",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "backups": [
+        "https://jyzyapi.com/provide/vod/",
+        "https://jinyingzy.com/provide/vod/"
+      ]
+    },
+    {
+      "key": "feifan",
+      "name": "非凡",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod?source=1840804598",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "backups": [
+        "https://cj.ffzyapi.com/api.php/provide/vod/",
+        "https://api.ffzyapi.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "key": "ws",
+      "name": "WS",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod?source=4118858385",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod?source=2761253814",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "backups": [
+        "https://www.hongniuzy2.com/api.php/provide/vod/",
+        "https://www.hongniuzy3.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "key": "guangsu",
+      "name": "光速",
+      "type": 1,
+      "api": "https://ys.cxkjg.cn/api/provide/vod?source=4247318859",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "backups": [
+        "https://api.guangsuapi.com/api.php/provide/vod/"
+      ]
+    }
+  ]
+}
